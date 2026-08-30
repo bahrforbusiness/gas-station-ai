@@ -1,0 +1,7 @@
+path: C:/Users/Admin/Downloads/gas-station-ai/datasets/dataset_plate
+
+train: train/images
+val: train/images
+
+names:
+  0: plate
