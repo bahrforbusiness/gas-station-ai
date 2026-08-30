@@ -28,23 +28,23 @@ outputs/
 plates/
 results/
 
-# Large media and model assets
-videos/
-*.mp4
-*.avi
-*.mov
-*.mkv
-*.jpg
-*.jpeg
-*.png
+# Keep project assets in Git so LFS can manage them
+!videos/
+!models/
+!weights/
+!datasets/
 
-# Trained model files
-models/
-weights/
-*.pt
+# Media files are intentionally tracked via Git LFS when present
+!*.mp4
+!*.avi
+!*.mov
+!*.mkv
+!*.jpg
+!*.jpeg
+!*.png
 
-# Dataset folders (optional)
-datasets/
+# Trained model files are tracked via Git LFS when present
+!*.pt
 
 # Jupyter
 .ipynb_checkpoints/
